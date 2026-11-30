@@ -1,0 +1,40 @@
+/* ===== Green & black colour scheme (mock-up) =====
+   Loaded after styles.css. To go back to red: delete this file and its <link> in each page. */
+:root{
+  --red:#0b7a3e;--red-dark:#075c2e;--red-tint:#ecf8f0;   /* the site's "brand colour" slots, now green */
+  --ink:#0d0d0d;--soft:#f3f5f3;--line:#e2e6e2;
+  --wa:#111;--wa-dark:#000;                               /* WhatsApp buttons go black so they don't merge with green */
+  --accent:#4ade80;--accent-soft:#bbf7d0;
+}
+
+/* Black header */
+.brand-logo{border-radius:50%}
+header{background:rgba(10,10,10,.94);border-bottom-color:#1f1f1f}
+.nav-links a,.header-call{color:#eaeaea}
+.nav-links a:hover,.header-call:hover{color:var(--accent)}
+.menu-toggle{background:#111;border-color:#eaeaea}
+.menu-toggle span,.menu-toggle span:before,.menu-toggle span:after{background:#eaeaea}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+@media(max-width:999px){.nav-links{background:#0d0d0d;border-bottom-color:#1f1f1f}.nav-links a{border-bottom-color:#1f1f1f}}
+
+/* Main banner accents */
+h1 span{color:var(--accent)}
+.eyebrow{color:var(--accent-soft)}
+.hero-points svg{color:var(--accent)}
+.hero{background:#000}
+
+/* Green accents elsewhere */
+.service:hover{border-color:#bfe8cf}
+input:focus,select:focus,textarea:focus{outline-color:#86efac}
+.videos{background:#000}
+.videos .kicker{color:var(--accent)}
+.footer-contact a:hover{color:var(--accent)}
+footer{background:#000}
+.next-steps li:before{background:var(--red)}
+
+
+/* Christmas pieces in green too */
+.hero .xmas-card .xmas-tag-title{color:var(--red)}
+.hero .xmas-card:after{border-color:rgba(11,122,62,.5)}
+.hero .xmas-card:before{box-shadow:0 0 0 3px var(--red)}
+.hero .xmas-twine,.hero .xmas-twine:after{background:repeating-linear-gradient(90deg,#0b7a3e 0 6px,#fff 6px 12px)}
